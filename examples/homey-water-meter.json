@@ -1,0 +1,11 @@
+﻿{
+  "meter_water": {
+    "capability": "meter_water",
+    "stateTopic": "water-meter/volume_total/state",
+    "setTopic": "",
+    "valueTemplate": "",
+    "outputTemplate": "",
+    "displayName": "Total vattenförbrukning",
+    "units": "m³"
+  }
+}
